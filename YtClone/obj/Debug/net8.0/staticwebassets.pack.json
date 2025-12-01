@@ -1,0 +1,61 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\mf827\\OneDrive\\Área de Trabalho\\GUARDAR\\CS\\yt-clone\\YtClone\\wwwroot\\thumbs\\38a916d5-845b-4859-99cc-9eae4f1e2093.jpg",
+      "PackagePath": "staticwebassets\\thumbs\\38a916d5-845b-4859-99cc-9eae4f1e2093.jpg"
+    },
+    {
+      "Id": "C:\\Users\\mf827\\OneDrive\\Área de Trabalho\\GUARDAR\\CS\\yt-clone\\YtClone\\wwwroot\\thumbs\\8bdf5342-4c32-40de-89b6-4ea0a458a133.jpg",
+      "PackagePath": "staticwebassets\\thumbs\\8bdf5342-4c32-40de-89b6-4ea0a458a133.jpg"
+    },
+    {
+      "Id": "C:\\Users\\mf827\\OneDrive\\Área de Trabalho\\GUARDAR\\CS\\yt-clone\\YtClone\\wwwroot\\uploads\\00774692-6e4e-4587-b083-339f2f9fedc7.mp4",
+      "PackagePath": "staticwebassets\\uploads\\00774692-6e4e-4587-b083-339f2f9fedc7.mp4"
+    },
+    {
+      "Id": "C:\\Users\\mf827\\OneDrive\\Área de Trabalho\\GUARDAR\\CS\\yt-clone\\YtClone\\wwwroot\\uploads\\0b1fbf80-1b16-444c-8313-1ec72cea88c5.mp4",
+      "PackagePath": "staticwebassets\\uploads\\0b1fbf80-1b16-444c-8313-1ec72cea88c5.mp4"
+    },
+    {
+      "Id": "C:\\Users\\mf827\\OneDrive\\Área de Trabalho\\GUARDAR\\CS\\yt-clone\\YtClone\\wwwroot\\uploads\\38a916d5-845b-4859-99cc-9eae4f1e2093.mp4",
+      "PackagePath": "staticwebassets\\uploads\\38a916d5-845b-4859-99cc-9eae4f1e2093.mp4"
+    },
+    {
+      "Id": "C:\\Users\\mf827\\OneDrive\\Área de Trabalho\\GUARDAR\\CS\\yt-clone\\YtClone\\wwwroot\\uploads\\820a8e1e-186a-463f-a0e6-27658bb6db35.mp4",
+      "PackagePath": "staticwebassets\\uploads\\820a8e1e-186a-463f-a0e6-27658bb6db35.mp4"
+    },
+    {
+      "Id": "C:\\Users\\mf827\\OneDrive\\Área de Trabalho\\GUARDAR\\CS\\yt-clone\\YtClone\\wwwroot\\uploads\\8bdf5342-4c32-40de-89b6-4ea0a458a133.mp4",
+      "PackagePath": "staticwebassets\\uploads\\8bdf5342-4c32-40de-89b6-4ea0a458a133.mp4"
+    },
+    {
+      "Id": "C:\\Users\\mf827\\OneDrive\\Área de Trabalho\\GUARDAR\\CS\\yt-clone\\YtClone\\wwwroot\\uploads\\92659307-f6ab-43d1-a94d-d0a7f5650cc1.mp4",
+      "PackagePath": "staticwebassets\\uploads\\92659307-f6ab-43d1-a94d-d0a7f5650cc1.mp4"
+    },
+    {
+      "Id": "C:\\Users\\mf827\\OneDrive\\Área de Trabalho\\GUARDAR\\CS\\yt-clone\\YtClone\\wwwroot\\uploads\\e01b2071-8c8d-4a78-853b-0605cff68ebe.mp4",
+      "PackagePath": "staticwebassets\\uploads\\e01b2071-8c8d-4a78-853b-0605cff68ebe.mp4"
+    },
+    {
+      "Id": "C:\\Users\\mf827\\OneDrive\\Área de Trabalho\\GUARDAR\\CS\\yt-clone\\YtClone\\wwwroot\\uploads\\e91889a6-191c-414a-8fe1-f8ea88702f7a.mp4",
+      "PackagePath": "staticwebassets\\uploads\\e91889a6-191c-414a-8fe1-f8ea88702f7a.mp4"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.YtClone.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.YtClone.props",
+      "PackagePath": "build\\YtClone.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.YtClone.props",
+      "PackagePath": "buildMultiTargeting\\YtClone.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.YtClone.props",
+      "PackagePath": "buildTransitive\\YtClone.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
